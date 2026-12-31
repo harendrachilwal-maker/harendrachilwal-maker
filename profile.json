@@ -1,0 +1,29 @@
+{
+  "_about": "Everything the profile README says that GitHub can't supply. scripts/build_readme.py reads this file and GitHub, then writes README.md. Which public repos show, their order (most recently pushed first) and their star counts come from GitHub. A project's line is the one written here; a public repo that isn't listed here yet shows its GitHub description, with new_project_emoji, in the last group. role, writing and elsewhere may be left empty: an empty one is left out of the README.",
+  "user": "harendrachilwal-maker",
+  "name": "Harendra Chilwal",
+  "role": "",
+  "intro": [
+    "I build small AI tools that turn messy everyday work into one clear page."
+  ],
+  "stars_from": 10,
+  "groups": ["AI tools", "More"],
+  "projects": {
+    "weekly-view-demo": {
+      "title": "Weekly View",
+      "emoji": "🗓️",
+      "group": "AI tools",
+      "line": "Paste a week of team messages and get one clear page: what shipped, what needs you, and what each person finished"
+    },
+    "dsr-check": {
+      "title": "Digital DSR",
+      "emoji": "🧾",
+      "group": "AI tools",
+      "line": "Reads photos of a daily sales report and its bills, then checks the sales against the money that came in"
+    }
+  },
+  "new_project_emoji": "🧩",
+  "skip": ["harendrachilwal-maker"],
+  "writing": [],
+  "elsewhere": []
+}
